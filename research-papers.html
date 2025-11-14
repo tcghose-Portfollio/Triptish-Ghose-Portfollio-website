@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prof. Dr. Triptish Chandra Ghose - Cardiologist</title>
+    <meta name="description" content="Professional portfolio of Prof. Dr. Triptish Chandra Ghose - Renowned Cardiologist, Professor, Researcher, and Writer">
+    <meta name="keywords" content="cardiologist, heart specialist, professor, medical research, Bangladesh">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Language selection removed: site will load directly -->
+    <div class="main-website" id="mainWebsite" style="display:block;">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <!-- Custom Cardiovascular Logo SVG -->
+                       <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                        <!-- Heart shape -->
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.27 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.77-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        <!-- Heartbeat line inside heart -->
+                        <path d="M6 12h2l1-3 2 6 1-3h2" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span>Triptish Ghose</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#appointment" class="nav-link">Appointment</a></li>
+                    <li><a href="#research" class="nav-link">Research</a></li>
+                    <li><a href="#books" class="nav-link">Books</a></li>
+                    <li><a href="#awards" class="nav-link">Awards</a></li>
+                    <li><a href="#news" class="nav-link">News</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li class="language-switcher">
+                        <button class="lang-switch active" id="enSwitch" onclick="switchLanguage('en')">EN</button>
+                        <span>|</span>
+                        <!-- Navigate to bangla.html when clicked -->
+                        <a class="lang-switch" id="bnSwitch" href="bangla.html">বাংলা</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+      <!-- Research Section -->
+        <section id="research" class="research">
+            <div class="container">
+                <h2 class="section-title fade-in">Research & Publications</h2>
+                <div class="research-grid fade-in">
+                    <div style="overflow-x:auto;">
+                    <table id="researchTable" style="width:100%;border-collapse:collapse;font-size:0.98rem;">
+                        <thead>
+                            <tr style="background:#f8f9fa;color:#E92329;">
+                                <th style="padding:6px 8px;border:1px solid #eee;">Serial</th>
+                                <th style="padding:6px 8px;border:1px solid #eee;">Title</th>
+                                <th style="padding:6px 8px;border:1px solid #eee;">Publisher / Journal</th>
+                                <th style="padding:6px 8px;border:1px solid #eee;">Place & Year</th>
+                                <th style="padding:6px 8px;border:1px solid #eee;">Details</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>Review of Diagnosis and Management of Chronic Heart Failure</td><td>Comilla BMA Journal, Vol. 24, No. 1, P. 80–86</td><td>Jan 2014</td><td><button class="btn" onclick="showResearchPopup(1)">View</button></td></tr>
+                            <tr><td>2</td><td>Genitourinary Infections in Diabetics: A Review</td><td>J. of Comilla Medical College Teachers Assoc., Vol. 16, No. 2</td><td>Jul 2014</td><td><button class="btn" onclick="showResearchPopup(2)">View</button></td></tr>
+                            <tr><td>3</td><td>Efficacy, Safety of Once-Daily 10 cm² Rivastigmine Patch...</td><td>Bangladesh J. of Neuroscience, Vol. 20, No. 1</td><td>Jan 2013</td><td><button class="btn" onclick="showResearchPopup(3)">View</button></td></tr>
+                            <tr><td>4</td><td>Role of Elevated Heart Rate in Ischemic Heart Disease</td><td>The ORION Medical Journal, Vol. 14, Issue 1</td><td>Dec 2011</td><td><button class="btn" onclick="showResearchPopup(4)">View</button></td></tr>
+                            <tr><td>5</td><td>Hypogonadism & Type 2 Diabetes With Erectile Dysfunction</td><td>Comilla BMA Journal, Vol. 24, No. 1</td><td>Jan 2011</td><td><button class="btn" onclick="showResearchPopup(5)">View</button></td></tr>
+                            <tr><td>6</td><td>Kawasaki Disease and its Influence on Coronary Artery</td><td>Comilla BMA Journal, Vol. 23, No. 2</td><td>Jul 2010</td><td><button class="btn" onclick="showResearchPopup(6)">View</button></td></tr>
+                            <tr><td>7</td><td>Influence of Heart Rate Reduction on Cardiovascular System</td><td>Comilla BMA Journal, Vol. 22, No. 1</td><td>Jan 2010</td><td><button class="btn" onclick="showResearchPopup(7)">View</button></td></tr>
+                            <tr><td>8</td><td>Isolated Systolic Hypertension: A Robust Risk Factor</td><td>The ORION Medical Journal, Vol. 31</td><td>Sep 2008</td><td><button class="btn" onclick="showResearchPopup(8)">View</button></td></tr>
+                            <tr><td>9</td><td>Trimetazidine MR in Patients with Stable Angina in Bangladesh</td><td>University Heart Journal, Vol. 4, No. 1</td><td>Jan 2008</td><td><button class="btn" onclick="showResearchPopup(9)">View</button></td></tr>
+                            <tr><td>10</td><td>Severe Heart Failure by Leg Isometric Exercise (LIE) Test</td><td>University Heart Journal, Vol. 3, No. 2</td><td>Jul 2007</td><td><button class="btn" onclick="showResearchPopup(10)">View</button></td></tr>
+                            <tr><td>11</td><td>Dyslipidaemia &amp; New Management Strategy</td><td>The ORION, Vol. 25</td><td>Sep 2006</td><td><button class="btn" onclick="showResearchPopup(11)">View</button></td></tr>
+                            <tr><td>12</td><td>I.V. Bolus Enoxaparin with Streptokinase in Acute MI</td><td>University Heart Journal, Vol. 1, No. 2</td><td>Jul 2005</td><td><button class="btn" onclick="showResearchPopup(12)">View</button></td></tr>
+                            <tr><td>13</td><td>Early Heart Failure Prognosis Using LIE Test</td><td>Comilla BMA Journal, Vol. 12, No. 1</td><td>Jan 2005</td><td><button class="btn" onclick="showResearchPopup(13)">View</button></td></tr>
+                            <tr><td>14</td><td>Clonazepam in Cardiac Neurosis with Panic Disorder</td><td>Rivotril News</td><td>2005</td><td><button class="btn" onclick="showResearchPopup(14)">View</button></td></tr>
+                            <tr><td>15</td><td>Thrombolytic Treatment of Acute MI: Bangladesh Perspective</td><td>Medicine Digest, Vol. 5, No. 1</td><td>Oct 2004</td><td><button class="btn" onclick="showResearchPopup(15)">View</button></td></tr>
+                            <tr><td>16</td><td>Streptokinase in Acute MI – 200 Cases Study</td><td>Comilla BMA Medical Journal, Vol. 10, No. 2</td><td>Jul 2003</td><td><button class="btn" onclick="showResearchPopup(16)">View</button></td></tr>
+                            <tr><td>17</td><td>Echocardiography Applications</td><td>Comilla BMA Medical Journal, Vol. 6, No. 1</td><td>Jan 1999</td><td><button class="btn" onclick="showResearchPopup(17)">View</button></td></tr>
+                            <tr><td>18</td><td>Risk Factors for Coronary Artery Disease – Review</td><td>Comilla BMA Medical Journal, Vol. 4, No. 1</td><td>Mar 1997</td><td><button class="btn" onclick="showResearchPopup(18)">View</button></td></tr>
+                            <tr><td>19</td><td>Leg Isometric Exercise Test for Cardiovascular System</td><td>Comilla BMA Medical Journal, Vol. 3, No. 1</td><td>Jan 1996</td><td><button class="btn" onclick="showResearchPopup(19)">View</button></td></tr>
+                            <tr><td>20</td><td>Leg Isometric Exercise in IHD with Heart Failure</td><td>Medical Journal of Uzbekistan</td><td>1992</td><td><button class="btn" onclick="showResearchPopup(20)">View</button></td></tr>
+                            <tr><td>21</td><td>Streptokinase in MI – 200 Cases Study (District)</td><td>Indian Heart Journal, Vol. 58, No. 5</td><td>Sep–Oct 2006</td><td><button class="btn" onclick="showResearchPopup(21)">View</button></td></tr>
+                            <tr><td>22</td><td>Enoxaparin + Streptokinase in Acute STEMI</td><td>National Conf., Bangladesh Cardiac Society</td><td>Dec 2004</td><td><button class="btn" onclick="showResearchPopup(22)">View</button></td></tr>
+                            <tr><td>23</td><td>Clinical Significance of Leg Isometric Exercise</td><td>Abstracts, Tashkent</td><td>Oct 1992</td><td><button class="btn" onclick="showResearchPopup(23)">View</button></td></tr>
+                            <!-- Add more rows as needed -->
+                        </tbody>
+                    </table>
+                    </div>
+                    <div style="text-align:center; margin-top: 1.5rem;">
+              
+               
+            </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+         <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>Prof. Dr. Triptish Chandra Ghose</h3>
+                        <p>Renowned cardiologist, professor, researcher, and writer dedicated to heart health and medical education.</p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#appointment">Appointment</a></li>
+                            <li><a href="#research">Research</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Contact Info</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Heart Home, 398 Maternity Road, Badurtala, Cumilla-3500, Bangladesh</p>
+                        <p><i class="fas fa-phone"></i> +880-1711-908745</p>
+                        <p><i class="fas fa-envelope"></i> triptish_60@yahoo.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Prof. Dr. Triptish Chandra Ghose. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Research Detail Popup -->
+    <div class="research-popup" id="researchPopup">
+        <div class="popup-content">
+            <span class="close-popup" id="closePopup">&times;</span>
+            <h2 id="popupTitle">Research Title</h2>
+            <div id="popupContent">
+                <p>Research details will be displayed here.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="js/script.js"></script>
+</body>
+</html>

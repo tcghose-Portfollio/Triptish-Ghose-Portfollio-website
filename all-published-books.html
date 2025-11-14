@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prof. Dr. Triptish Chandra Ghose - Cardiologist</title>
+    <meta name="description" content="Professional portfolio of Prof. Dr. Triptish Chandra Ghose - Renowned Cardiologist, Professor, Researcher, and Writer">
+    <meta name="keywords" content="cardiologist, heart specialist, professor, medical research, Bangladesh">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Language selection removed: site will load directly -->
+    <div class="main-website" id="mainWebsite" style="display:block;">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <!-- Custom Cardiovascular Logo SVG -->
+                       <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                        <!-- Heart shape -->
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.27 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.77-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        <!-- Heartbeat line inside heart -->
+                        <path d="M6 12h2l1-3 2 6 1-3h2" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span>Triptish Ghose</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#appointment" class="nav-link">Appointment</a></li>
+                    <li><a href="#research" class="nav-link">Research</a></li>
+                    <li><a href="#books" class="nav-link">Books</a></li>
+                    <li><a href="#awards" class="nav-link">Awards</a></li>
+                    <li><a href="#news" class="nav-link">News</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li class="language-switcher">
+                        <button class="lang-switch active" id="enSwitch" onclick="switchLanguage('en')">EN</button>
+                        <span>|</span>
+                        <!-- Navigate to bangla.html when clicked -->
+                        <a class="lang-switch" id="bnSwitch" href="bangla.html">বাংলা</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+
+
+          <!-- Books Section -->
+        <section id="books" class="books">
+            <div class="container">
+                <h2 class="section-title fade-in">Published Books</h2>
+                <div class="books-grid fade-in">
+                    <!-- Existing published books -->
+                    <div class="book-item" onclick="window.open('assets/Nari-O-Hridrog.pdf', '_blank')" style="cursor:pointer;">
+                        <div class="book-cover">
+                            <img src="assets/nari-o-hridrog.jpg" alt="Nari-O-Hridrog Book Cover" style="width:100%;height:100%;object-fit:cover;border-radius:8px;" />
+                        </div>
+                        <div class="book-info">
+                            <h3>Nari-O-Hridrog</h3>
+                            <p>"Nari-O-Hridrog" is a health awareness initiative focused on women's heart health.</p>
+                            <span class="book-year">Feb 2011</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item" onclick="window.open('assets/Shisho-kishor-Sastho-Kotha.pdf', '_blank')" style="cursor:pointer;">
+                        <div class="book-cover">
+                            <img src="assets/shisho-kishor-sastho-kotha.jpg" alt="Shisho-kishor-Sastho-Kotha Book Cover" style="width:100%;height:100%;object-fit:cover;border-radius:8px;" />
+                        </div>
+                        <div class="book-info">
+                            <h3>Shisho-kishor-Sastho-Kotha</h3>
+                            <p>"Spreading health awareness among school-age children and teenagers for a brighter tomorrow."</p>
+                            <span class="book-year">2018</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item" onclick="window.open('assets/Udayer-Suryoday-Chari.pdf', '_blank')" style="cursor:pointer;">
+                        <div class="book-cover">
+                            <img src="assets/Hridoyer-Duplicate-Chabi.jpg" alt="Hridoyer-Duplicate-Chabi Book Cover" style="width:100%;height:100%;object-fit:cover;border-radius:8px;" />
+                        </div>
+                        <div class="book-info">
+                            <h3>Hridoyer-Duplicate-Chabi</h3>
+                            <p>Key to every heart — Hridoyer Duplicate Chabi.</p>
+                            <span class="book-year">2016</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item" onclick="window.open('assets/Poems-of-the-Heart.pdf', '_blank')" style="cursor:pointer;">
+                        <div class="book-cover">
+                            <img src="assets/Heart-Attack-Stroke.jpg" alt="Heart-Attack-Stroke Book Cover" style="width:100%;height:100%;object-fit:cover;border-radius:8px;" />
+                        </div>
+                        <div class="book-info">
+                            <h3>Heart-Attack-Stroke</h3>
+                            <p>Act fast — every second counts against Heart Attack & Stroke.</p>
+                            <span class="book-year">2014</span>
+                        </div>
+                    </div>
+
+                    <!-- 6 Demo / placeholder books added below - replace assets with real files when available -->
+                    <div class="book-item" onclick="window.open('assets/demo-book-1.pdf', '_blank')" style="cursor:pointer;">
+                        <div class="book-cover">
+                            <img src="assets/demo-book-1.jpg" alt="Demo Book 1 Cover" style="width:100%;height:100%;object-fit:cover;border-radius:8px;" />
+                        </div>
+                        <div class="book-info">
+                            <h3>Demo Book 1: Cardiac Care Basics</h3>
+                            <p>An introductory guide to heart-healthy living and prevention strategies.</p>
+                            <span class="book-year">2020</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item" onclick="window.open('assets/demo-book-2.pdf', '_blank')" style="cursor:pointer;">
+                        <div class="book-cover">
+                            <img src="assets/demo-book-2.jpg" alt="Demo Book 2 Cover" style="width:100%;height:100%;object-fit:cover;border-radius:8px;" />
+                        </div>
+                        <div class="book-info">
+                            <h3>Demo Book 2: Hypertension & You</h3>
+                            <p>Clear explanations and lifestyle tips for managing high blood pressure.</p>
+                            <span class="book-year">2019</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item" onclick="window.open('assets/demo-book-3.pdf', '_blank')" style="cursor:pointer;">
+                        <div class="book-cover">
+                            <img src="assets/demo-book-3.jpg" alt="Demo Book 3 Cover" style="width:100%;height:100%;object-fit:cover;border-radius:8px;" />
+                        </div>
+                        <div class="book-info">
+                            <h3>Demo Book 3: Nutrition for Heart Health</h3>
+                            <p>Practical dietary guidance backed by clinical insights.</p>
+                            <span class="book-year">2021</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item" onclick="window.open('assets/demo-book-4.pdf', '_blank')" style="cursor:pointer;">
+                        <div class="book-cover">
+                            <img src="assets/demo-book-4.jpg" alt="Demo Book 4 Cover" style="width:100%;height:100%;object-fit:cover;border-radius:8px;" />
+                        </div>
+                        <div class="book-info">
+                            <h3>Demo Book 4: Pediatric Cardiology Notes</h3>
+                            <p>Concise notes and case studies about children's heart conditions.</p>
+                            <span class="book-year">2017</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item" onclick="window.open('assets/demo-book-5.pdf', '_blank')" style="cursor:pointer;">
+                        <div class="book-cover">
+                            <img src="assets/demo-book-5.jpg" alt="Demo Book 5 Cover" style="width:100%;height:100%;object-fit:cover;border-radius:8px;" />
+                        </div>
+                        <div class="book-info">
+                            <h3>Demo Book 5: Rehabilitation After MI</h3>
+                            <p>Rehab protocols and patient stories following myocardial infarction.</p>
+                            <span class="book-year">2015</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item" onclick="window.open('assets/demo-book-6.pdf', '_blank')" style="cursor:pointer;">
+                        <div class="book-cover">
+                            <img src="assets/demo-book-6.jpg" alt="Demo Book 6 Cover" style="width:100%;height:100%;object-fit:cover;border-radius:8px;" />
+                        </div>
+                        <div class="book-info">
+                            <h3>Demo Book 6: Mind & Heart — A Holistic View</h3>
+                            <p>Connections between mental health and cardiovascular well-being.</p>
+                            <span class="book-year">2022</span>
+                        </div>
+                    </div>
+
+                </div>
+                
+                </div>
+            </div>
+
+            
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>Prof. Dr. Triptish Chandra Ghose</h3>
+                        <p>Renowned cardiologist, professor, researcher, and writer dedicated to heart health and medical education.</p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#appointment">Appointment</a></li>
+                            <li><a href="#research">Research</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Contact Info</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Heart Home, 398 Maternity Road, Badurtala, Cumilla-3500, Bangladesh</p>
+                        <p><i class="fas fa-phone"></i> +880-1711-908745</p>
+                        <p><i class="fas fa-envelope"></i> triptish_60@yahoo.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Prof. Dr. Triptish Chandra Ghose. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Research Detail Popup -->
+    <div class="research-popup" id="researchPopup">
+        <div class="popup-content">
+            <span class="close-popup" id="closePopup">&times;</span>
+            <h2 id="popupTitle">Research Title</h2>
+            <div id="popupContent">
+                <p>Research details will be displayed here.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="js/script.js"></script>
+</body>
+</html>
